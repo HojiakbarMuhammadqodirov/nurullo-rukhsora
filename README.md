@@ -3,9 +3,9 @@
 Interaktiv onlayn to'y taklifnomasi. Konvert animatsiya bilan ochiladi, ichidan
 taklifnoma chiqib keladi.
 
-**Sana:** 22 avgust 2026, shanba
-**Manzil:** Nihol to'yxonasi — Xo'jaobod, Baliqchi tumani, Andijon viloyati
-**Taklif etuvchilar:** Yaxshiboyev Dilshodbeklar oilasi
+**Sana:** 21 avgust 2026, juma
+**Manzil:** Nuroniy to'yxonasi — Xaqqulobod, Norin tumani, Namangan viloyati
+**Taklif etuvchilar:** Turgunboyev Azamjonlar oilasi
 
 ## Tarkibi
 
@@ -31,8 +31,8 @@ Sana, vaqt va xarita havolalari — `index.html` ichidagi `CONFIG` blokida:
 
 ```js
 var CONFIG = {
-  date: '2026-08-22T11:00:00',
-  calYear: 2026, calMonth: 7, calHighlight: 22,
+  date: '2026-08-21T11:00:00',
+  calYear: 2026, calMonth: 7, calHighlight: 21,
   mapGoogle: '...', mapQuery: '...'
 };
 ```
