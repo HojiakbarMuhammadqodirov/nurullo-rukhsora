@@ -1,0 +1,1672 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120608">
+<title>Rukhsora Omonboyeva — 22.08.2026</title>
+<meta name="description" content="22 avgust 2026, shanba.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Caveat:wght@400;500;600&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23140709'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23C9A227' stroke-width='1.4'/%3E%3Ccircle cx='16' cy='16' r='3.4' fill='%23C9A227'/%3E%3C/svg%3E">
+
+<style>
+/* ═══════════════════════════════════════════════════════════
+   TUNGI IPAK — Rukhsora uchun
+   Zamin: chuqur bordo-qora tun · Naqsh: Marg'ilon atlasi
+   Yorug'lik: oltin foil · Yagona iliq obyekt: xat qog'ozi
+   ═══════════════════════════════════════════════════════════ */
+
+:root{
+  /* tun */
+  --n0:#0E0507;
+  --n1:#170709;
+  --n2:#230A0F;
+  --n3:#340E15;
+
+  /* oltin */
+  --g-deep:#7A5C24;
+  --g:#C9A227;
+  --g-soft:#E7CE8C;
+  --g-light:#FBF0CE;
+  --foil:linear-gradient(168deg,#6E5320 0%,#C9A227 20%,#F6E7B4 42%,#C9A227 58%,#8A6B2C 76%,#EBD69B 100%);
+  --foil-flat:linear-gradient(120deg,#A9861F 0%,#F0DDA6 46%,#A9861F 100%);
+
+  /* atlas qizili */
+  --coral:#A9293A;
+  --coral-2:#8C1D2B;
+  --coral-deep:#5E1019;
+
+  /* qog'oz */
+  --paper:#FDF9F0;
+  --paper-2:#F5ECDA;
+  --paper-3:#EADCC2;
+  --ink:#22160F;
+  --ink-2:#4C3A29;
+  --ink-3:#7A6650;
+
+  /* tunda matn */
+  --tx:#EFE2CE;
+  --tx-2:rgba(239,226,206,.72);
+  --tx-3:rgba(239,226,206,.46);
+
+  --shell:min(600px,100%);
+  --pad:clamp(20px,5.6vw,40px);
+
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --caps:'Cinzel','Cormorant Garamond',serif;
+  --script:'Pinyon Script','Cormorant Garamond',cursive;
+  --hand:'Caveat','Segoe Script',cursive;
+  --arabic:'Amiri','Traditional Arabic',serif;
+
+  --ease:cubic-bezier(.16,1,.3,1);
+  --ease-mass:cubic-bezier(.32,.72,0,1);
+  --ease-swing:cubic-bezier(.62,.02,.2,1);
+
+  /* z-shkala */
+  --z-bg:0; --z-motif:1; --z-dust:2; --z-vig:3;
+  --z-page:10; --z-edge:60; --z-thread:65; --z-bar:70; --z-gate:90; --z-grain:96;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+
+body{
+  min-height:100dvh;
+  background:var(--n0);
+  color:var(--tx);
+  font-family:var(--serif);
+  font-weight:300;
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+body.locked{overflow:hidden;height:100dvh;}
+
+img,canvas,svg{display:block;max-width:100%;}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;}
+a{color:inherit;}
+::selection{background:rgba(201,162,39,.32);color:var(--g-light);}
+
+:focus-visible{outline:1px solid var(--g-soft);outline-offset:3px;border-radius:4px;}
+
+/* ═══════════ 0. ATMOSFERA ═══════════ */
+
+.bg-night{
+  position:fixed;inset:0;z-index:var(--z-bg);pointer-events:none;
+  background:
+    radial-gradient(125% 82% at 50% -12%, #4A1420 0%, #2A0B12 38%, var(--n1) 68%, var(--n0) 100%),
+    radial-gradient(72% 54% at 8% 104%, rgba(169,41,58,.20) 0%, transparent 62%),
+    radial-gradient(64% 50% at 94% 88%, rgba(201,162,39,.11) 0%, transparent 60%);
+}
+.bg-ikat{
+  position:fixed;inset:-14% -6%;z-index:var(--z-motif);pointer-events:none;
+  opacity:.20;
+  background-repeat:repeat;
+  background-size:280px auto;
+  mix-blend-mode:soft-light;
+  will-change:transform;
+}
+#dust{position:fixed;inset:0;z-index:var(--z-dust);pointer-events:none;}
+.vignette{
+  position:fixed;inset:0;z-index:var(--z-vig);pointer-events:none;
+  background:radial-gradient(118% 92% at 50% 42%, transparent 38%, rgba(0,0,0,.58) 100%);
+}
+.grain{
+  position:fixed;inset:0;z-index:var(--z-grain);pointer-events:none;
+  opacity:.055;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+#thread{position:fixed;inset:0;z-index:var(--z-thread);pointer-events:none;mix-blend-mode:screen;}
+
+/* atlas hoshiyalar */
+.edge{
+  position:fixed;left:0;right:0;height:10px;z-index:var(--z-edge);
+  background-repeat:repeat-x;background-size:auto 100%;
+  opacity:0;transition:opacity 1.1s ease 1.15s;pointer-events:none;
+}
+.edge.top{top:0;box-shadow:0 3px 16px rgba(0,0,0,.6);}
+.edge.bot{bottom:0;box-shadow:0 -3px 16px rgba(0,0,0,.6);}
+body.entered .edge{opacity:.92;}
+
+/* tikuv chizig'i — scroll progressi */
+.prog{
+  position:fixed;z-index:var(--z-edge);
+  right:max(8px,env(safe-area-inset-right));top:22vh;bottom:22vh;width:1px;
+  background:rgba(231,206,140,.13);
+  opacity:0;transition:opacity .9s ease 1.3s;pointer-events:none;
+}
+body.entered .prog{opacity:1;}
+.prog i{
+  display:block;width:100%;height:100%;transform-origin:top;
+  transform:scaleY(var(--p,0));
+  background:linear-gradient(180deg,rgba(201,162,39,.15),var(--g-soft) 40%,var(--g));
+}
+.prog b{
+  position:absolute;left:50%;top:calc(var(--p,0) * 100%);
+  width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;
+  background:var(--g-light);box-shadow:0 0 8px 2px rgba(201,162,39,.6);
+}
+@media (max-width:520px){ .prog{display:none;} }
+
+/* ═══════════ 1. DARVOZA — yulduzli tun ═══════════ */
+
+#gate{
+  position:fixed;inset:0;z-index:var(--z-gate);
+  display:flex;align-items:center;justify-content:center;
+  padding:24px;cursor:pointer;
+  background:
+    radial-gradient(120% 84% at 50% 44%, #3A101A 0%, #1D080D 44%, #0B0406 100%);
+  transition:opacity .95s var(--ease-mass);
+}
+#gate.gone{opacity:0;pointer-events:none;}
+#gstars{position:absolute;inset:0;}
+
+.gate-plate{
+  position:relative;z-index:2;text-align:center;
+  transition:opacity .75s var(--ease-mass), transform 1.05s var(--ease-mass), filter .75s ease;
+  will-change:transform,opacity;
+}
+#gate.open .gate-plate{opacity:0;transform:scale(1.5);filter:blur(6px);}
+
+.medal{
+  position:relative;
+  width:clamp(150px,42vw,196px);height:clamp(150px,42vw,196px);
+  margin:0 auto clamp(26px,6vw,36px);
+  display:grid;place-items:center;
+}
+.medal::after{
+  content:'';position:absolute;inset:-24%;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,39,.30) 0%,rgba(201,162,39,.07) 36%,transparent 66%);
+  opacity:0;animation:halo 2.6s .9s var(--ease) forwards, halobreath 6.5s 3.4s ease-in-out infinite;
+}
+@keyframes halo{to{opacity:1;}}
+@keyframes halobreath{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.09);opacity:1}}
+
+.gate-name{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(40px,12vw,64px);line-height:1.02;
+  letter-spacing:.14em;padding-left:.14em;
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;
+  opacity:0;animation:riseIn 1.3s 1.35s var(--ease) forwards;
+}
+.gate-sur{
+  font-family:var(--caps);font-weight:400;
+  font-size:clamp(10px,2.9vw,12.5px);letter-spacing:.42em;text-transform:uppercase;
+  color:rgba(231,206,140,.62);margin-top:14px;padding-left:.42em;
+  opacity:0;animation:riseIn 1.3s 1.6s var(--ease) forwards;
+}
+.gate-rule{
+  width:78px;height:1px;margin:22px auto 0;
+  background:linear-gradient(90deg,transparent,var(--g),transparent);
+  opacity:0;animation:riseIn 1.2s 1.8s var(--ease) forwards;
+}
+.gate-hint{
+  margin-top:clamp(30px,7vw,42px);
+  font-family:var(--caps);font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;
+  color:rgba(231,206,140,.72);padding-left:.34em;
+  opacity:0;animation:riseIn 1.1s 2.1s var(--ease) forwards;
+}
+.gate-arrow{
+  width:1px;height:26px;margin:13px auto 0;
+  background:linear-gradient(180deg,rgba(231,206,140,.85),transparent);
+  opacity:0;animation:riseIn .9s 2.3s var(--ease) forwards, hintPulse 2.5s 2.8s ease-in-out infinite;
+}
+@keyframes riseIn{from{opacity:0;transform:translateY(14px);filter:blur(5px);}to{opacity:1;transform:none;filter:blur(0);}}
+@keyframes hintPulse{0%,100%{transform:scaleY(.45);opacity:.35}50%{transform:scaleY(1);opacity:1}}
+
+/* ochilish paytidagi oltin to'lqin */
+.gate-flash{
+  position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;
+  background:radial-gradient(circle at 50% 44%, rgba(255,240,205,.85) 0%, rgba(201,162,39,.28) 22%, transparent 58%);
+}
+#gate.open .gate-flash{animation:flash 1.15s var(--ease-mass) forwards;}
+@keyframes flash{0%{opacity:0;transform:scale(.55)}22%{opacity:1}100%{opacity:0;transform:scale(2.1)}}
+
+/* ═══════════ 2. BOSHQARUV ═══════════ */
+
+#bar{
+  position:fixed;z-index:var(--z-bar);top:0;left:0;right:0;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px var(--pad);
+  padding-top:max(14px,env(safe-area-inset-top));
+  opacity:0;transform:translateY(-16px);pointer-events:none;
+  transition:opacity .85s var(--ease) 1s, transform .85s var(--ease) 1s;
+}
+body.entered #bar{opacity:1;transform:none;}
+body.entered #bar > *{pointer-events:auto;}
+
+.island{
+  display:flex;align-items:center;padding:4px;border-radius:999px;
+  background:rgba(24,9,12,.6);
+  border:1px solid rgba(231,206,140,.20);
+  -webkit-backdrop-filter:blur(16px) saturate(150%);
+  backdrop-filter:blur(16px) saturate(150%);
+  box-shadow:0 12px 34px -16px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,244,214,.10);
+}
+.lang-pill{position:relative;}
+#langThumb{
+  position:absolute;z-index:1;top:4px;bottom:4px;left:4px;
+  width:calc((100% - 8px)/3);border-radius:999px;
+  background:var(--foil-flat);
+  box-shadow:0 3px 12px -3px rgba(201,162,39,.55), inset 0 1px 0 rgba(255,255,255,.4);
+  transform:translateX(calc(var(--i,0) * 100%));
+  transition:transform .6s var(--ease-mass);
+}
+.lang-btn{
+  position:relative;z-index:2;
+  font-family:var(--caps);font-size:10.5px;font-weight:500;
+  letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(231,206,140,.66);
+  padding:8px 0;width:46px;text-align:center;border-radius:999px;
+  transition:color .5s var(--ease-mass);
+}
+.lang-btn.active{color:#1C070B;}
+
+.icon-btn{
+  position:relative;width:40px;height:40px;flex:0 0 40px;border-radius:999px;
+  display:grid;place-items:center;color:var(--g-soft);
+  background:rgba(24,9,12,.6);
+  border:1px solid rgba(231,206,140,.20);
+  -webkit-backdrop-filter:blur(16px) saturate(150%);
+  backdrop-filter:blur(16px) saturate(150%);
+  box-shadow:0 12px 34px -16px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,244,214,.10);
+  transition:transform .4s var(--ease-mass), color .4s ease, background .4s ease;
+}
+.icon-btn:hover{transform:scale(1.07);color:var(--g-light);}
+.icon-btn:active{transform:scale(.93);}
+.icon-btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;}
+.icon-btn .on{display:none;}
+.icon-btn.playing{background:rgba(201,162,39,.16);color:var(--g-light);}
+.icon-btn.playing .on{display:block;}
+.icon-btn.playing .off{display:none;}
+.icon-btn.playing::after{
+  content:'';position:absolute;inset:0;border-radius:999px;
+  border:1px solid rgba(231,206,140,.45);
+  animation:pulseRing 2.8s var(--ease) infinite;
+}
+@keyframes pulseRing{0%{transform:scale(1);opacity:.65}70%{transform:scale(1.5);opacity:0}100%{opacity:0}}
+
+/* ═══════════ 3. SAHIFA KARKASI ═══════════ */
+
+#page{
+  position:relative;z-index:var(--z-page);
+  opacity:0;transform:translateY(22px);filter:blur(8px);
+  transition:opacity 1.15s var(--ease-mass) .5s, transform 1.15s var(--ease-mass) .5s, filter 1.15s var(--ease-mass) .5s;
+  padding:0 var(--pad) calc(48px + env(safe-area-inset-bottom));
+}
+body.entered #page{opacity:1;transform:none;filter:blur(0);}
+
+.shell{width:var(--shell);margin:0 auto;}
+section{padding:clamp(64px,15vw,112px) 0;}
+
+.reveal{opacity:0;transform:translateY(28px);filter:blur(6px);}
+.reveal.in{animation:revealUp 1.05s var(--d,0s) var(--ease) forwards;}
+@keyframes revealUp{to{opacity:1;transform:none;filter:blur(0);}}
+
+.eyebrow{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  font-family:var(--caps);font-size:9.5px;font-weight:500;
+  letter-spacing:.44em;text-transform:uppercase;padding-left:.44em;
+  color:var(--g-soft);
+}
+.eyebrow::before,.eyebrow::after{
+  content:'';height:1px;width:clamp(20px,7vw,34px);
+  background:linear-gradient(90deg,transparent,var(--g));
+}
+.eyebrow::after{background:linear-gradient(90deg,var(--g),transparent);}
+
+h2{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(27px,7.2vw,40px);letter-spacing:.01em;line-height:1.24;
+  text-align:center;margin:18px auto 0;max-width:20ch;
+  text-wrap:balance;
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+.foil{background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;}
+
+/* ═══════════ 4. HERO ═══════════ */
+
+#hero{padding-top:clamp(102px,26vw,152px);text-align:center;}
+
+.hero-mark{width:clamp(112px,30vw,144px);margin:0 auto clamp(24px,6vw,34px);position:relative;}
+.hero-mark::after{
+  content:'';position:absolute;inset:-30%;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,162,39,.16),transparent 64%);
+  pointer-events:none;
+}
+
+.hero-name{
+  font-family:var(--script);font-weight:400;
+  font-size:clamp(58px,18vw,104px);line-height:1.06;padding:0 .06em;
+  background:var(--foil);background-size:220% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:foilShift 9s ease-in-out infinite;
+}
+@keyframes foilShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+.hero-sur{
+  font-family:var(--caps);font-size:clamp(10px,2.9vw,12.5px);
+  letter-spacing:.46em;text-transform:uppercase;padding-left:.46em;
+  color:var(--tx-3);margin-top:18px;
+}
+.hero-rule{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:clamp(28px,7vw,40px);}
+.hero-rule i{height:1px;width:min(76px,19vw);background:linear-gradient(90deg,transparent,var(--g));}
+.hero-rule i:last-child{background:linear-gradient(90deg,var(--g),transparent);}
+.hero-rule b{color:var(--g);font-size:11px;font-weight:400;}
+.hero-date{
+  font-family:var(--serif);font-weight:300;
+  font-size:clamp(18px,4.8vw,24px);letter-spacing:.34em;padding-left:.34em;
+  margin-top:22px;color:var(--tx);
+  font-variant-numeric:tabular-nums;
+}
+.hero-from{
+  font-family:var(--hand);font-size:clamp(19px,5vw,24px);
+  color:var(--g-soft);margin-top:12px;
+}
+
+/* ═══════════ 5. XAT — yagona iliq obyekt ═══════════ */
+
+#letter .frame{
+  position:relative;margin-top:clamp(28px,7vw,40px);
+  padding:clamp(6px,1.5vw,10px);border-radius:14px;
+  background:var(--foil);
+  box-shadow:
+    0 70px 120px -60px rgba(0,0,0,.95),
+    0 30px 60px -40px rgba(0,0,0,.8),
+    0 0 90px -30px rgba(201,162,39,.28),
+    inset 0 1px 0 rgba(255,255,255,.32);
+}
+#letter .frame::before{
+  content:'';position:absolute;inset:0;border-radius:14px;pointer-events:none;
+  background:linear-gradient(158deg,rgba(255,255,255,.28),transparent 44%,rgba(0,0,0,.24));
+}
+.paper{
+  position:relative;border-radius:7px;overflow:hidden;
+  background:radial-gradient(122% 62% at 50% 0%, #FFFDF6 0%, var(--paper) 32%, var(--paper-2) 100%);
+  color:var(--ink);
+  padding:clamp(34px,8.5vw,58px) clamp(22px,6.5vw,50px) clamp(38px,9vw,56px);
+  box-shadow:inset 0 0 0 1px rgba(122,92,36,.26), inset 0 2px 30px rgba(122,92,36,.10);
+}
+.paper::before{
+  content:'';position:absolute;inset:0;pointer-events:none;opacity:.30;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23p)' opacity='.32'/%3E%3C/svg%3E");
+}
+.paper-rule{
+  position:absolute;inset:clamp(9px,2.2vw,15px);border-radius:4px;pointer-events:none;
+  border:1px solid rgba(122,92,36,.30);
+}
+.paper-rule::before{content:'';position:absolute;inset:4px;border:1px solid rgba(201,162,39,.20);border-radius:2px;}
+.paper-in{position:relative;z-index:2;}
+
+.corner{position:absolute;width:clamp(34px,8vw,52px);height:auto;pointer-events:none;opacity:.7;z-index:3;}
+.corner.tl{top:clamp(7px,1.7vw,12px);left:clamp(7px,1.7vw,12px);}
+.corner.tr{top:clamp(7px,1.7vw,12px);right:clamp(7px,1.7vw,12px);transform:scaleX(-1);}
+.corner.bl{bottom:clamp(7px,1.7vw,12px);left:clamp(7px,1.7vw,12px);transform:scaleY(-1);}
+.corner.br{bottom:clamp(7px,1.7vw,12px);right:clamp(7px,1.7vw,12px);transform:scale(-1,-1);}
+.corner path{fill:none;stroke:rgba(122,92,36,.55);stroke-width:1;stroke-linecap:round;}
+
+.salut{
+  font-family:var(--hand);font-size:clamp(32px,8.5vw,46px);line-height:1.06;
+  color:var(--coral-2);margin-bottom:clamp(18px,4.5vw,26px);
+}
+.ltxt p{
+  font-size:clamp(15.5px,4.1vw,18px);font-weight:400;line-height:1.88;
+  color:var(--ink-2);margin-bottom:1.15em;max-width:60ch;
+  text-wrap:pretty;
+}
+.ltxt p:last-child{margin-bottom:0;}
+.w{display:inline-block;opacity:0;filter:blur(4px);transform:translateY(5px);}
+.ltxt p.ink .w{animation:inkIn .55s var(--ease) forwards;animation-delay:var(--d,0s);}
+@keyframes inkIn{to{opacity:1;filter:blur(0);transform:none;}}
+
+.sign{margin-top:clamp(30px,8vw,44px);text-align:right;}
+.sign-name{font-family:var(--hand);font-size:clamp(29px,7.4vw,38px);color:var(--coral-2);line-height:1.1;}
+.sign-note{
+  display:block;font-family:var(--caps);font-size:9.5px;
+  letter-spacing:.24em;text-transform:uppercase;padding-left:.24em;
+  color:var(--ink-3);margin-top:9px;line-height:1.7;
+  text-wrap:balance;
+}
+
+/* ═══════════ 6. SHE'R ═══════════ */
+
+#poem{text-align:center;}
+
+.poem-card{
+  position:relative;text-align:left;
+  margin-top:clamp(30px,7.5vw,44px);
+  padding:clamp(30px,7.5vw,52px) clamp(20px,5.5vw,44px);
+  border-radius:12px;
+  background:linear-gradient(162deg, rgba(52,14,21,.62) 0%, rgba(23,7,9,.72) 100%);
+  border:1px solid rgba(231,206,140,.22);
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  box-shadow:
+    inset 0 1px 0 rgba(255,244,214,.09),
+    inset 0 0 60px rgba(201,162,39,.05),
+    0 40px 80px -50px rgba(0,0,0,.95);
+}
+.poem-card::before,.poem-card::after{
+  content:'';position:absolute;width:28px;height:28px;border:1px solid var(--g);opacity:.6;
+}
+.poem-card::before{top:-1px;left:-1px;border-right:0;border-bottom:0;border-radius:12px 0 0 0;}
+.poem-card::after{bottom:-1px;right:-1px;border-left:0;border-top:0;border-radius:0 0 12px 0;}
+
+.poem-lines{display:grid;gap:clamp(9px,2.4vw,14px);}
+.pl{
+  display:grid;grid-template-columns:1.7em 1fr;align-items:baseline;
+  gap:clamp(8px,2.6vw,16px);
+  opacity:0;transform:translateY(16px);filter:blur(5px);
+}
+.pl.in{animation:revealUp .95s var(--d,0s) var(--ease) forwards;}
+.pl .rail{
+  font-family:var(--caps);font-size:11px;font-weight:500;letter-spacing:.05em;
+  color:rgba(201,162,39,.55);text-align:right;
+  border-right:1px solid rgba(231,206,140,.16);
+  padding-right:clamp(8px,2.6vw,14px);
+  line-height:1.9;
+}
+.pl .txt{
+  font-size:clamp(16px,4.3vw,19.5px);font-weight:300;font-style:italic;
+  line-height:1.75;color:var(--tx);text-wrap:pretty;
+}
+.pl .txt .cap{
+  font-style:normal;font-weight:400;font-size:1.22em;
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.poem-tr{
+  margin-top:clamp(22px,5.5vw,32px);padding-top:clamp(18px,4.5vw,24px);
+  border-top:1px solid rgba(231,206,140,.14);
+  font-size:14.5px;font-style:italic;font-weight:300;line-height:1.8;
+  color:var(--tx-2);
+}
+.poem-note{
+  margin-top:clamp(20px,5vw,28px);
+  font-family:var(--caps);font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;
+  padding-left:.26em;color:rgba(201,162,39,.62);text-align:center;
+}
+
+/* ═══════════ 7. OYAT ═══════════ */
+
+#verse{text-align:center;}
+.bism{
+  font-family:var(--arabic);font-size:clamp(25px,7.4vw,38px);direction:rtl;line-height:1.9;
+  background:linear-gradient(170deg,#8A6B2C,#C9A227 34%,#F4E3AC 54%,#8A6B2C 82%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.bism-tr{font-size:13.5px;font-style:italic;color:var(--tx-3);margin-top:10px;}
+.ayah-box{
+  position:relative;margin:clamp(28px,7vw,42px) auto 0;max-width:44ch;
+  padding:clamp(24px,6vw,36px) clamp(20px,5vw,34px);border-radius:12px;
+  background:linear-gradient(162deg, rgba(52,14,21,.5) 0%, rgba(23,7,9,.62) 100%);
+  border:1px solid rgba(231,206,140,.18);
+  box-shadow:inset 0 1px 0 rgba(255,244,214,.07), 0 34px 70px -48px rgba(0,0,0,.9);
+}
+.ayah{
+  font-family:var(--arabic);font-size:clamp(19px,5.2vw,25px);direction:rtl;line-height:2.2;
+  color:var(--g-light);
+}
+.ayah-tr{
+  font-size:clamp(15px,4vw,17px);font-weight:300;font-style:italic;line-height:1.85;
+  color:var(--tx);margin-top:20px;text-wrap:pretty;
+}
+.ayah-src{
+  font-family:var(--caps);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;
+  padding-left:.3em;color:rgba(201,162,39,.72);margin-top:16px;
+}
+
+/* ═══════════ 8. SANA ═══════════ */
+
+#when{text-align:center;}
+
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(7px,2.2vw,13px);margin-top:clamp(30px,7vw,42px);}
+.cd .u{
+  position:relative;overflow:hidden;border-radius:10px;
+  padding:clamp(14px,3.8vw,20px) 4px clamp(11px,3vw,15px);
+  background:linear-gradient(162deg, rgba(52,14,21,.55) 0%, rgba(23,7,9,.68) 100%);
+  border:1px solid rgba(231,206,140,.18);
+  box-shadow:inset 0 1px 0 rgba(255,244,214,.08), 0 20px 40px -32px rgba(0,0,0,.9);
+}
+.cd .u::after{
+  content:'';position:absolute;left:22%;right:22%;top:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(231,206,140,.5),transparent);
+}
+.cd .n{
+  position:relative;height:1.06em;
+  font-size:clamp(27px,8.4vw,42px);font-weight:300;line-height:1.06;
+  font-variant-numeric:tabular-nums;letter-spacing:.01em;
+}
+.cd .n span{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.cd .n span.out{animation:digOut .42s var(--ease) forwards;}
+.cd .n span.in{animation:digIn .42s var(--ease) forwards;}
+@keyframes digOut{to{opacity:0;transform:translateY(-58%);filter:blur(3px);}}
+@keyframes digIn{from{opacity:0;transform:translateY(58%);filter:blur(3px);}to{opacity:1;transform:none;filter:blur(0);}}
+.cd .l{
+  font-family:var(--caps);font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;
+  padding-left:.2em;color:var(--tx-3);margin-top:11px;
+}
+
+.cal{
+  margin-top:clamp(28px,7vw,40px);border-radius:12px;
+  padding:clamp(18px,5vw,28px) clamp(12px,4vw,24px);
+  background:linear-gradient(162deg, rgba(52,14,21,.5) 0%, rgba(23,7,9,.64) 100%);
+  border:1px solid rgba(231,206,140,.18);
+  box-shadow:inset 0 1px 0 rgba(255,244,214,.07), 0 30px 60px -44px rgba(0,0,0,.9);
+}
+.cal-h{
+  font-family:var(--caps);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;
+  padding-left:.3em;color:var(--g-soft);margin-bottom:18px;
+}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px 0;}
+.cal-dow{
+  font-family:var(--caps);font-size:9px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--tx-3);padding-bottom:10px;
+}
+.cal-d{
+  position:relative;font-size:14px;font-weight:300;padding:8px 0;
+  color:var(--tx-2);font-variant-numeric:tabular-nums;
+}
+.cal-d.empty{visibility:hidden;}
+.cal-d.hot{color:#22160F;font-weight:500;}
+.cal-d.hot::before{
+  content:'';position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;
+  border-radius:50%;background:var(--foil-flat);
+  box-shadow:0 0 22px -4px rgba(201,162,39,.7), inset 0 1px 0 rgba(255,255,255,.5);
+}
+.cal-d span{position:relative;z-index:1;}
+.note{font-size:14px;font-style:italic;font-weight:300;color:var(--tx-3);margin-top:22px;}
+
+/* ═══════════ 9. MANZIL ═══════════ */
+
+#where{text-align:center;}
+.venue{
+  font-size:clamp(25px,6.6vw,34px);font-weight:400;margin-top:clamp(26px,6.5vw,36px);
+  background:var(--foil);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.addr{font-size:15px;font-weight:300;color:var(--tx-2);margin-top:12px;line-height:1.75;}
+.maps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:clamp(26px,6.5vw,34px);}
+.map-btn{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--caps);font-size:10.5px;font-weight:500;
+  letter-spacing:.2em;text-transform:uppercase;text-decoration:none;
+  color:var(--g-soft);border:1px solid rgba(231,206,140,.42);
+  padding:13px 22px 13px 24px;border-radius:999px;
+  background:rgba(52,14,21,.32);
+  transition:transform .4s var(--ease-mass), color .4s ease, border-color .4s ease, background .4s ease, box-shadow .4s ease;
+}
+.map-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+.map-btn:hover{
+  color:#1C070B;border-color:transparent;background:var(--foil-flat);
+  transform:translateY(-2px);
+  box-shadow:0 14px 30px -14px rgba(201,162,39,.6);
+}
+.map-btn:active{transform:translateY(0) scale(.98);}
+
+/* ═══════════ 10. DUO + FOOT ═══════════ */
+
+#end{text-align:center;padding-bottom:clamp(48px,12vw,80px);}
+.dua{
+  font-size:clamp(16px,4.3vw,19px);font-weight:300;font-style:italic;line-height:1.85;
+  color:var(--tx);max-width:26ch;margin:clamp(26px,6.5vw,36px) auto 0;text-wrap:pretty;
+}
+.foot{
+  margin-top:clamp(44px,11vw,64px);padding-top:28px;
+  border-top:1px solid rgba(231,206,140,.16);
+  font-family:var(--caps);font-size:10px;letter-spacing:.3em;text-transform:uppercase;
+  padding-left:.3em;color:var(--tx-3);
+}
+
+/* ═══════════ 11. SUZANI ═══════════ */
+
+.suz{width:100%;height:auto;overflow:visible;}
+.suz path,.suz circle,.suz line{
+  fill:none;stroke:var(--g);stroke-width:1.5;stroke-linecap:round;
+  stroke-dasharray:5 4;opacity:0;
+}
+.suz .r{stroke:var(--coral);}
+.suz .dot{fill:var(--g-soft);stroke:none;opacity:0;}
+.suz.stitched path,.suz.stitched circle,.suz.stitched line{
+  animation:stitch .95s var(--ease) forwards;animation-delay:var(--d,0s);
+}
+.suz.stitched .dot{animation:pop .5s var(--ease) forwards;animation-delay:var(--d,0s);}
+@keyframes stitch{from{opacity:0;stroke-dashoffset:60;}to{opacity:1;stroke-dashoffset:0;}}
+@keyframes pop{from{opacity:0;transform:scale(.2);}to{opacity:.92;transform:none;}}
+.suz circle,.suz .dot{transform-box:fill-box;transform-origin:center;}
+
+.divider{width:104px;margin:clamp(30px,7.5vw,44px) auto 0;}
+
+/* ═══════════ 12. REDUCED MOTION ═══════════ */
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *,*::before,*::after{
+    animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+  }
+  .reveal,.pl{opacity:1;transform:none;filter:none;}
+  .w{opacity:1;filter:none;transform:none;}
+  .suz path,.suz circle,.suz line,.suz .dot{opacity:1;stroke-dashoffset:0;}
+  .gate-name,.gate-sur,.gate-rule,.gate-hint,.gate-arrow{opacity:1;}
+  #thread,#dust{display:none;}
+  .bg-ikat{transform:none !important;}
+}
+</style>
+</head>
+
+<body class="locked">
+
+<div class="bg-night"></div>
+<div class="bg-ikat" id="bgIkat"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="vignette"></div>
+<canvas id="thread" aria-hidden="true"></canvas>
+
+<!-- ═══════════ DARVOZA ═══════════ -->
+<div id="gate" role="button" tabindex="0" aria-label="Ochish">
+  <canvas id="gstars" aria-hidden="true"></canvas>
+  <div class="gate-flash" aria-hidden="true"></div>
+  <div class="gate-plate">
+    <div class="medal" id="gateMedal" aria-hidden="true"></div>
+    <div class="gate-name">Rukhsora</div>
+    <div class="gate-sur">Omonboyeva</div>
+    <div class="gate-rule"></div>
+    <div class="gate-hint" data-t="hint">Ochish uchun bosing</div>
+    <div class="gate-arrow"></div>
+  </div>
+</div>
+
+<div class="edge top" id="edgeT" aria-hidden="true"></div>
+<div class="edge bot" id="edgeB" aria-hidden="true"></div>
+<div class="prog" aria-hidden="true"><i id="progFill"></i><b id="progDot"></b></div>
+
+<!-- ═══════════ BOSHQARUV ═══════════ -->
+<header id="bar">
+  <nav class="island lang-pill" id="langPill" aria-label="Til">
+    <span id="langThumb" aria-hidden="true"></span>
+    <button class="lang-btn active" data-lang="uz" lang="uz">uz</button>
+    <button class="lang-btn" data-lang="ru" lang="ru">ru</button>
+    <button class="lang-btn" data-lang="en" lang="en">en</button>
+  </nav>
+  <button class="icon-btn" id="musicBtn" aria-label="Musiqa" aria-pressed="false">
+    <svg class="off" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <svg class="on" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path d="M4 4l16 16" stroke-width="1.1" opacity=".55"/></svg>
+  </button>
+</header>
+
+<!-- ═══════════ SAHIFA ═══════════ -->
+<main id="page">
+  <div class="shell">
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Rukhsora">
+      <div class="hero-mark" id="heroMark" aria-hidden="true"></div>
+      <h1 class="hero-name reveal">Rukhsora</h1>
+      <div class="hero-sur reveal" style="--d:.08s">Omonboyeva</div>
+      <div class="hero-rule reveal" style="--d:.16s"><i></i><b>&#10022;</b><i></i></div>
+      <div class="hero-date reveal" style="--d:.24s">22 &middot; 08 &middot; 2026</div>
+      <div class="hero-from reveal" style="--d:.32s" data-t="heroFrom">Nurullodan</div>
+    </section>
+
+    <!-- XAT -->
+    <section id="letter">
+      <div class="eyebrow reveal" data-t="letterEye">Xat</div>
+      <article class="frame reveal" style="--d:.1s">
+        <div class="paper">
+          <div class="paper-rule" aria-hidden="true"></div>
+          <svg class="corner tl" viewBox="0 0 60 60" aria-hidden="true"><path d="M4 56V22C4 12 12 4 22 4h34"/><path d="M12 56V26c0-8 6-14 14-14h30"/><path d="M4 22c8 0 14-6 14-14"/></svg>
+          <svg class="corner tr" viewBox="0 0 60 60" aria-hidden="true"><path d="M4 56V22C4 12 12 4 22 4h34"/><path d="M12 56V26c0-8 6-14 14-14h30"/><path d="M4 22c8 0 14-6 14-14"/></svg>
+          <svg class="corner bl" viewBox="0 0 60 60" aria-hidden="true"><path d="M4 56V22C4 12 12 4 22 4h34"/><path d="M12 56V26c0-8 6-14 14-14h30"/><path d="M4 22c8 0 14-6 14-14"/></svg>
+          <svg class="corner br" viewBox="0 0 60 60" aria-hidden="true"><path d="M4 56V22C4 12 12 4 22 4h34"/><path d="M12 56V26c0-8 6-14 14-14h30"/><path d="M4 22c8 0 14-6 14-14"/></svg>
+          <div class="paper-in">
+            <div class="salut" data-t="salut">Rukhsora,</div>
+            <div class="ltxt" id="ltxt"></div>
+            <div class="sign">
+              <div class="sign-name" data-t="signName">Nurullo</div>
+              <small class="sign-note" data-t="signNote">seniki</small>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="divider"><svg class="suz" data-suz="small" viewBox="-70 -70 140 140" aria-hidden="true"></svg></div>
+    </section>
+
+    <!-- SHE'R -->
+    <section id="poem">
+      <div class="eyebrow reveal" data-t="poemEye">She'r</div>
+      <h2 class="reveal" style="--d:.08s" data-t="poemTitle"></h2>
+      <div class="poem-card reveal" style="--d:.16s">
+        <div class="poem-lines" id="poemLines"></div>
+        <div class="poem-tr" id="poemTr" hidden></div>
+      </div>
+      <div class="poem-note reveal" data-t="poemNote"></div>
+      <div class="divider"><svg class="suz" data-suz="small" viewBox="-70 -70 140 140" aria-hidden="true"></svg></div>
+    </section>
+
+    <!-- OYAT -->
+    <section id="verse">
+      <div class="bism reveal">&#1576;&#1616;&#1587;&#1618;&#1605;&#1616; &#1575;&#1604;&#1604;&#1617;&#1614;&#1607;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1618;&#1605;&#1614;&#1648;&#1606;&#1616; &#1575;&#1604;&#1585;&#1617;&#1614;&#1581;&#1616;&#1610;&#1605;&#1616;</div>
+      <div class="bism-tr reveal" style="--d:.08s" data-t="bismTr"></div>
+      <div class="ayah-box reveal" style="--d:.16s">
+        <div class="ayah">&#1608;&#1614;&#1605;&#1616;&#1606;&#1618; &#1570;&#1610;&#1614;&#1575;&#1578;&#1616;&#1607;&#1616; &#1571;&#1614;&#1606;&#1618; &#1582;&#1614;&#1604;&#1614;&#1602;&#1614; &#1604;&#1614;&#1603;&#1615;&#1605; &#1605;&#1616;&#1617;&#1606;&#1618; &#1571;&#1614;&#1606;&#1601;&#1615;&#1587;&#1616;&#1603;&#1615;&#1605;&#1618; &#1571;&#1614;&#1586;&#1618;&#1608;&#1614;&#1575;&#1580;&#1611;&#1575; &#1604;&#1616;&#1617;&#1578;&#1614;&#1587;&#1618;&#1603;&#1615;&#1606;&#1615;&#1608;&#1575; &#1573;&#1616;&#1604;&#1614;&#1610;&#1618;&#1607;&#1614;&#1575; &#1608;&#1614;&#1580;&#1614;&#1593;&#1614;&#1604;&#1614; &#1576;&#1614;&#1610;&#1618;&#1606;&#1614;&#1603;&#1615;&#1605; &#1605;&#1614;&#1608;&#1614;&#1583;&#1614;&#1617;&#1577;&#1611; &#1608;&#1614;&#1585;&#1614;&#1581;&#1618;&#1605;&#1614;&#1577;&#1611;</div>
+        <div class="ayah-tr" data-t="verse"></div>
+        <div class="ayah-src" data-t="verseSrc"></div>
+      </div>
+      <div class="divider"><svg class="suz" data-suz="small" viewBox="-70 -70 140 140" aria-hidden="true"></svg></div>
+    </section>
+
+    <!-- SANA -->
+    <section id="when">
+      <div class="eyebrow reveal" data-t="whenEye">Sana</div>
+      <h2 class="reveal" style="--d:.08s" data-t="whenTitle"></h2>
+
+      <div class="cd reveal" style="--d:.16s">
+        <div class="u"><div class="n" id="cdD"></div><div class="l" data-t="cdD"></div></div>
+        <div class="u"><div class="n" id="cdH"></div><div class="l" data-t="cdH"></div></div>
+        <div class="u"><div class="n" id="cdM"></div><div class="l" data-t="cdM"></div></div>
+        <div class="u"><div class="n" id="cdS"></div><div class="l" data-t="cdS"></div></div>
+      </div>
+
+      <div class="cal reveal" style="--d:.24s">
+        <div class="cal-h" data-t="calTitle"></div>
+        <div class="cal-g" id="calGrid"></div>
+      </div>
+
+      <div class="note reveal" data-t="whenNote"></div>
+    </section>
+
+    <!-- MANZIL -->
+    <section id="where">
+      <div class="eyebrow reveal" data-t="whereEye">Manzil</div>
+      <div class="venue reveal" style="--d:.08s" data-t="venueName"></div>
+      <address class="addr reveal" style="--d:.16s;font-style:normal" data-t="venueAddr"></address>
+      <div class="maps reveal" style="--d:.24s">
+        <a class="map-btn" id="mapG" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-t="mapG"></span>
+        </a>
+        <a class="map-btn" id="mapY" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-t="mapY"></span>
+        </a>
+      </div>
+      <div class="divider"><svg class="suz" data-suz="small" viewBox="-70 -70 140 140" aria-hidden="true"></svg></div>
+    </section>
+
+    <!-- DUO -->
+    <footer id="end">
+      <div class="hero-mark" style="width:clamp(96px,24vw,116px)" aria-hidden="true">
+        <svg class="suz" data-suz="big" viewBox="-84 -84 168 168"></svg>
+      </div>
+      <p class="dua reveal" data-t="dua"></p>
+      <div class="foot reveal" style="--d:.08s">Rukhsora &amp; Nurullo &middot; 22.08.2026</div>
+    </footer>
+
+  </div>
+</main>
+
+<div class="grain" aria-hidden="true"></div>
+<audio id="au" loop preload="none"></audio>
+
+<script>
+(function(){
+'use strict';
+
+/* ═══════════════════════════════════════════════════════════
+   CONFIG
+   ═══════════════════════════════════════════════════════════ */
+var CONFIG = {
+  date: '2026-08-22T11:00:00',
+  calYear: 2026,
+  calMonth: 7,                 /* 0=Yanvar ... 7=Avgust */
+  calHighlight: 22,
+  mapQuery: "Nihol to'yxonasi, Guzar MFY, Baliqchi tumani, Andijon viloyati, Uzbekistan",
+  music: 'music.m4a',
+  autoplay: true               /* darvoza ochilganda musiqa mayin ko'tariladi */
+};
+CONFIG.mapGoogle = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(CONFIG.mapQuery);
+
+/* ═══════════════════════════════════════════════════════════
+   MATNLAR — uz / ru / en
+   Xat: "letter" massivi · She'r: "poem" massivi (akrostix)
+   ═══════════════════════════════════════════════════════════ */
+var T = {
+
+uz:{
+  htmlLang:'uz',
+  hint:"Ochish uchun bosing",
+  heroFrom:"Nurullodan",
+
+  letterEye:"Xat",
+  salut:"Rukhsora,",
+  letter:[
+    "Bu sahifada mehmonlar uchun bironta ham so'z yo'q. U boshidan oxirigacha sening qo'lingda ochilsin deb yozilgan.",
+    "Atlasni to'qishdan oldin iplarning o'zini bo'yashadi. Naqsh matoda emas, ipning ichida tug'iladi — keyin nima to'qilsa ham, o'sha naqsh chiqadi. Men ham seni shunday tanlaganman: hali hech narsa to'qilmasidan ancha oldin.",
+    "Ismingni birinchi marta ovoz chiqarib aytgan kunim esimda. O'shanda u oddiy bir so'z edi. Endi esa men har tongda o'sha so'zni ichimda takrorlab uyg'onaman.",
+    "Atlasning ranglari chetlarida bir-biriga singib ketadi — qayeri qizil, qayeri oltin, ajratib bo'lmaydi. Bundan buyon mening kunlarim ham seniki bilan shunday qo'shilib ketadi. Menga aynan shunisi yoqadi.",
+    "Men senga faqat yengil kunlar va'da qilmayman — buni hech kim va'da qila olmaydi. Lekin og'ir kunlarda ham yoningdan jilmasligimga so'z beraman. Bu — men bera oladigan eng katta so'z.",
+    "22-avgust kuni men seni kutaman. Undan keyingi har bir kunni esa — sen bilan birga kutaman.",
+    "Seni tanlaganim uchun emas — meni tanlaganing uchun rahmat."
+  ],
+  signName:"Nurullo",
+  signNote:"sening yagonang",
+
+  poemEye:"She'r",
+  poemTitle:"Ismingdagi sakkiz qator",
+  poemNote:"Har qatorning birinchi harfi — sening isming",
+  poem:[
+    "Rostini aytsam — seni ko'rgan kunim",
+    "umrim ikkiga bo'lindi: oldin va keyin.",
+    "Kunlarni sanadim, oylarni kutdim,",
+    "har tongda ismingni takrorlab uyg'ondim.",
+    "Sen kulsang, ichimda bahor uyg'onadi,",
+    "oydin kechalar ham senga o'xshaydi.",
+    "Rozi bo'lganingni eshitgan kunim —",
+    "asrlik orzuyim ro'yobga chiqdi."
+  ],
+
+  bismTr:"Mehribon va rahmli Alloh nomi bilan",
+  verse:"“Sizlar ular bilan orom topishingiz uchun o'zlaringizdan juftlar yaratgani hamda oralaringizda mehr-muhabbat va rahm-shafqat paydo qilgani ham Uning oyat-belgilaridandir.”",
+  verseSrc:"Rum surasi, 21-oyat",
+
+  whenEye:"Sana",
+  whenTitle:"22-avgust, shanba",
+  whenNote:"Shu kungacha qolgan vaqt",
+  cdD:"Kun", cdH:"Soat", cdM:"Daqiqa", cdS:"Soniya",
+  calTitle:"Avgust 2026",
+  dows:["Du","Se","Cho","Pa","Ju","Sha","Ya"],
+
+  whereEye:"Manzil",
+  venueName:"Nihol to'yxonasi",
+  venueAddr:"Guzar M.F.Y, Baliqchi tumani, Andijon viloyati",
+  mapG:"Google xarita", mapY:"Yandex xarita",
+
+  dua:"Alloh taolo ikkovingizga baxt-saodat, mehr-oqibat va uzoq umr ato etsin. Omin!"
+},
+
+ru:{
+  htmlLang:'ru',
+  hint:"Нажмите, чтобы открыть",
+  heroFrom:"от Нурулло",
+
+  letterEye:"Письмо",
+  salut:"Рухсора,",
+  letter:[
+    "На этой странице нет ни одного слова для гостей. От первой строки до последней она написана, чтобы открыться в твоих руках.",
+    "Прежде чем соткать атлас, красят сами нити. Узор рождается не в ткани, а внутри нити — и что бы потом ни ткали, выходит именно он. Так и я выбрал тебя: задолго до того, как хоть что-то было соткано.",
+    "Я помню день, когда впервые произнёс твоё имя вслух. Тогда это было обычное слово. Теперь я просыпаюсь, повторяя его про себя.",
+    "У атласа цвета перетекают друг в друга по краям, и не разобрать, где красное, а где золотое. Вот так с этого дня мои дни сольются с твоими. Мне это нравится больше всего.",
+    "Я не обещаю тебе только лёгких дней — этого не может обещать никто. Но обещаю, что и в тяжёлые не отойду от тебя. Это самое большое слово, какое у меня есть.",
+    "22 августа я буду ждать тебя. А каждый следующий день — буду ждать вместе с тобой.",
+    "Спасибо не за то, что я выбрал тебя, а за то, что ты выбрала меня."
+  ],
+  signName:"Нурулло",
+  signNote:"твой единственный",
+
+  poemEye:"Стихи",
+  poemTitle:"Восемь строк в твоём имени",
+  poemNote:"Первая буква каждой строки — твоё имя",
+  poem:null,                     /* uz akrostix ko'rsatiladi */
+  poemTr:"Честно говоря — с того дня, как я тебя увидел, моя жизнь разделилась надвое: до и после. Я считал дни и ждал месяцы, каждое утро просыпался, повторяя твоё имя. Когда ты смеёшься, во мне просыпается весна, и даже лунные ночи похожи на тебя. В день, когда я услышал твоё «да», сбылась мечта длиною в целый век.",
+
+  bismTr:"Во имя Аллаха, Милостивого, Милосердного",
+  verse:"«Среди Его знамений — то, что Он сотворил из вас самих жён для вас, чтобы вы находили в них покой, и установил между вами любовь и милосердие.»",
+  verseSrc:"Сура Ар-Рум, аят 21",
+
+  whenEye:"Дата",
+  whenTitle:"22 августа, суббота",
+  whenNote:"Столько осталось до этого дня",
+  cdD:"Дней", cdH:"Часов", cdM:"Минут", cdS:"Секунд",
+  calTitle:"Август 2026",
+  dows:["Пн","Вт","Ср","Чт","Пт","Сб","Вс"],
+
+  whereEye:"Адрес",
+  venueName:"Дом торжеств «Нихол»",
+  venueAddr:"Махалля Гузар, Балыкчинский район, Андижанская область",
+  mapG:"Google карта", mapY:"Яндекс карта",
+
+  dua:"Пусть Всевышний дарует вам двоим счастье, взаимную любовь и долгую жизнь. Аминь!"
+},
+
+en:{
+  htmlLang:'en',
+  hint:"Tap to open",
+  heroFrom:"from Nurullo",
+
+  letterEye:"A letter",
+  salut:"Rukhsora,",
+  letter:[
+    "There is not a single word on this page meant for the guests. From the first line to the last, it was written to be opened in your hands.",
+    "Before atlas silk is woven, the threads themselves are dyed. The pattern is born inside the thread, not in the cloth — and whatever is woven afterwards, that same pattern appears. That is how I chose you: long before anything at all had been woven.",
+    "I remember the day I first said your name out loud. It was an ordinary word then. Now I wake up repeating it to myself, quietly enough that no one hears.",
+    "In atlas the colours bleed into one another at the edges, and you cannot tell where the crimson ends and the gold begins. From this day on, my days will run into yours the same way. That is the part I love most.",
+    "I am not promising you easy days — no one can promise that. I am promising that I will not step away from you on the hard ones. It is the largest word I have.",
+    "On the 22nd of August I will be waiting for you. And every day after that — I will be waiting together with you.",
+    "Thank you — not for my choosing you, but for your choosing me."
+  ],
+  signName:"Nurullo",
+  signNote:"your only one",
+
+  poemEye:"A poem",
+  poemTitle:"Eight lines inside your name",
+  poemNote:"The first letter of every line spells your name",
+  poem:[
+    "Right from the first day something in me settled,",
+    "unhurried and certain, the way real things are.",
+    "Keeping your name like a light in my pocket,",
+    "hoping you would stay — and you stayed.",
+    "Some people arrive and the whole room rearranges;",
+    "others pass through and are gone by morning.",
+    "Rukhsora, you arrived — and the rest of my life",
+    "arranged itself quietly around you."
+  ],
+
+  bismTr:"In the name of Allah, the Most Gracious, the Most Merciful",
+  verse:"“And among His signs is that He created for you mates from among yourselves, that you may find tranquillity in them; and He placed between you affection and mercy.”",
+  verseSrc:"Surah Ar-Rum, verse 21",
+
+  whenEye:"The date",
+  whenTitle:"Saturday, 22 August",
+  whenNote:"Time left until that day",
+  cdD:"Days", cdH:"Hours", cdM:"Minutes", cdS:"Seconds",
+  calTitle:"August 2026",
+  dows:["Mo","Tu","We","Th","Fr","Sa","Su"],
+
+  whereEye:"Venue",
+  venueName:"Nihol Wedding Hall",
+  venueAddr:"Guzar neighbourhood, Baliqchi district, Andijan region",
+  mapG:"Google map", mapY:"Yandex map",
+
+  dua:"May Allah bless you both with happiness, love and a long life together. Ameen!"
+}
+
+};
+
+/* ═══════════════ yordamchilar ═══════════════ */
+var $  = function(s,c){ return (c||document).querySelector(s); };
+var $$ = function(s,c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var NS = 'http://www.w3.org/2000/svg';
+
+/* ═══════════════════════════════════════════════════════════
+   ATLAS — Marg'ilon ikat naqshi, kanvasda generatsiya qilinadi
+
+   Haqiqiy atlasda naqsh chetlari "yoyilib" ketadi, chunki iplar
+   to'qishdan oldin bo'yaladi va to'qishda biroz siljiydi. Shu
+   jarayonni takrorlaymiz: avval tekis naqsh chiziladi, keyin
+   har bir ko'ndalang qator gorizontal siljitib qayta chiziladi.
+   ═══════════════════════════════════════════════════════════ */
+
+var PAL = {
+  night:{ ground:'#1A070B', coral:'#7E1A28', gold:'#A8871F', cream:'#D9C79E', shade:'rgba(0,0,0,.5)' },
+  edge: { ground:'#2A0A11', coral:'#8C1D2B', gold:'#C9A227', cream:'#E7CE8C', shade:'rgba(0,0,0,.42)' }
+};
+
+function almond(c,x,y,w,h){
+  c.beginPath();
+  c.moveTo(x, y-h/2);
+  c.bezierCurveTo(x+w*0.62, y-h*0.24, x+w*0.62, y+h*0.24, x, y+h/2);
+  c.bezierCurveTo(x-w*0.62, y+h*0.24, x-w*0.62, y-h*0.24, x, y-h/2);
+  c.closePath();
+}
+
+function ram(c,x,y,r){                       /* qo'chqor shoxi — spiral */
+  c.beginPath();
+  for(var a=0; a<Math.PI*3.1; a+=0.12){
+    var rr = r * (1 - a/(Math.PI*3.6));
+    var px = x + Math.cos(a)*rr, py = y + Math.sin(a)*rr*0.8;
+    if(a===0) c.moveTo(px,py); else c.lineTo(px,py);
+  }
+  c.stroke();
+}
+
+function drawMotif(c, p, x, y, w, h){
+  c.fillStyle = p.gold;   almond(c,x,y,w,h); c.fill();
+  c.fillStyle = p.cream;  almond(c,x,y,w*0.66,h*0.68); c.fill();
+  c.fillStyle = p.coral;  almond(c,x,y,w*0.34,h*0.36); c.fill();
+  c.fillStyle = p.gold;
+  c.beginPath(); c.arc(x, y, Math.min(w,h)*0.055, 0, 6.284); c.fill();
+
+  c.fillStyle = p.cream;
+  var i, n = 3;
+  for(i=0;i<n;i++){
+    var oy = y + (i - (n-1)/2) * h*0.22;
+    c.beginPath(); c.arc(x - w*0.52, oy, w*0.032, 0, 6.284); c.fill();
+    c.beginPath(); c.arc(x + w*0.52, oy, w*0.032, 0, 6.284); c.fill();
+  }
+
+  c.strokeStyle = p.gold; c.lineWidth = Math.max(1.2, w*0.024);
+  ram(c, x, y - h*0.62, w*0.12);
+  ram(c, x, y + h*0.62, w*0.12);
+}
+
+function makeAtlas(w, h, opt){
+  opt = opt || {};
+  var p = opt.pal || PAL.night;
+  var cols = opt.cols || 3, rows = opt.rows || 4, amp = opt.amp || 11;
+
+  var A = document.createElement('canvas'); A.width=w; A.height=h;
+  var a = A.getContext('2d');
+
+  a.fillStyle = p.ground; a.fillRect(0,0,w,h);
+
+  a.strokeStyle = 'rgba(0,0,0,.24)'; a.lineWidth = 1;
+  for(var vx=0; vx<w; vx+=9){ a.beginPath(); a.moveTo(vx,0); a.lineTo(vx,h); a.stroke(); }
+
+  var cw = w/cols, rh = h/rows, cx, ry;
+  for(cx=0; cx<cols; cx++){
+    for(ry=-1; ry<=rows; ry++){
+      var mx = cw*(cx+0.5);
+      var my = rh*(ry+0.5) + (cx%2 ? rh*0.5 : 0);
+      drawMotif(a, p, mx, my, cw*0.74, rh*0.80);
+    }
+  }
+
+  /* ikat "yoyilishi" — qatorma-qator siljitib qayta chizish */
+  var B = document.createElement('canvas'); B.width=w; B.height=h;
+  var b = B.getContext('2d');
+  var step = 2, y, t, dx;
+  for(y=0; y<h; y+=step){
+    t = y*0.14;
+    dx = (Math.sin(t)*0.52 + Math.sin(t*2.31+1.7)*0.31 + Math.sin(t*5.13+0.4)*0.17) * amp;
+    dx = Math.round(dx);
+    b.drawImage(A, 0, y, w, step, dx, y, w, step);
+    if(dx > 0)      b.drawImage(A, 0, y, w, step, dx - w, y, w, step);
+    else if(dx < 0) b.drawImage(A, 0, y, w, step, dx + w, y, w, step);
+  }
+
+  if(opt.shade){
+    var gr = b.createLinearGradient(0,0,w,0);
+    gr.addColorStop(0,   p.shade);
+    gr.addColorStop(.28, 'rgba(0,0,0,0)');
+    gr.addColorStop(.72, 'rgba(0,0,0,0)');
+    gr.addColorStop(1,   p.shade);
+    b.fillStyle = gr; b.fillRect(0,0,w,h);
+  }
+
+  return B.toDataURL('image/jpeg', 0.84);
+}
+
+/* fon naqshi + hoshiyalar */
+(function(){
+  var tile = makeAtlas(280, 420, {pal:PAL.night, cols:2, rows:3, amp:10});
+  $('#bgIkat').style.backgroundImage = 'url('+tile+')';
+
+  var strip = makeAtlas(150, 26, {pal:PAL.edge, cols:2, rows:1, amp:5});
+  $('#edgeT').style.backgroundImage = 'url('+strip+')';
+  $('#edgeB').style.backgroundImage = 'url('+strip+')';
+})();
+
+/* ═══════════════════════════════════════════════════════════
+   SUZANI — kashta naqshi, ip bilan tikilib chiqadi
+   ═══════════════════════════════════════════════════════════ */
+
+function buildSuzani(svg, size){
+  var big = (size === 'big');
+  var petals = big ? 8 : 6;
+  var R      = big ? 56 : 44;
+  var i;
+
+  function add(tag, attrs, delay){
+    var e = document.createElementNS(NS, tag);
+    for(var k in attrs) e.setAttribute(k, attrs[k]);
+    e.style.setProperty('--d', delay.toFixed(2)+'s');
+    svg.appendChild(e);
+    return e;
+  }
+
+  add('circle', {cx:0, cy:0, r:9, 'class':'r'}, 0);
+  add('circle', {cx:0, cy:0, r:15}, .08);
+
+  var pd = 'M0,-16 C ' + (R*0.30) + ',' + (-R*0.52) + ' ' + (R*0.30) + ',' + (-R*0.86) +
+           ' 0,' + (-R) + ' C ' + (-R*0.30) + ',' + (-R*0.86) + ' ' + (-R*0.30) + ',' + (-R*0.52) + ' 0,-16 Z';
+  for(i=0;i<petals;i++){
+    add('path', {d:pd, transform:'rotate('+(360/petals*i)+')'}, 0.18 + i*0.07);
+  }
+
+  var pd2 = 'M0,-14 C ' + (R*0.18) + ',' + (-R*0.36) + ' ' + (R*0.18) + ',' + (-R*0.55) +
+            ' 0,' + (-R*0.64) + ' C ' + (-R*0.18) + ',' + (-R*0.55) + ' ' + (-R*0.18) + ',' + (-R*0.36) + ' 0,-14 Z';
+  for(i=0;i<petals;i++){
+    add('path', {d:pd2, 'class':'r', transform:'rotate('+(360/petals*i + 360/petals/2)+')'}, 0.34 + i*0.06);
+  }
+
+  var dots = big ? 18 : 12, rr = R + 12;
+  for(i=0;i<dots;i++){
+    var a = (Math.PI*2/dots)*i;
+    add('circle', {cx:(Math.cos(a)*rr).toFixed(2), cy:(Math.sin(a)*rr).toFixed(2), r:2.1, 'class':'dot'}, 0.62 + i*0.03);
+  }
+
+  if(big){
+    add('circle', {cx:0, cy:0, r:R+22}, 1.0);
+    add('circle', {cx:0, cy:0, r:R+26, 'class':'r'}, 1.12);
+  }
+}
+
+$$('.suz').forEach(function(s){ buildSuzani(s, s.getAttribute('data-suz')); });
+
+/* darvoza medali va hero belgisi */
+(function(){
+  var g = document.createElementNS(NS,'svg');
+  g.setAttribute('viewBox','-84 -84 168 168');
+  g.setAttribute('class','suz');
+  g.style.width = '100%';
+  buildSuzani(g,'big');
+  /* qorong'i fonda kashta oltin rangda ko'rinsin */
+  $$('path,circle', g).forEach(function(e){
+    if(e.classList.contains('dot')) e.style.fill = '#FBF0CE';
+    else e.style.stroke = e.classList.contains('r') ? '#E7CE8C' : '#C9A227';
+  });
+  $('#gateMedal').appendChild(g);
+  /* medal darvoza ko'ringan zahoti o'zi tikiladi */
+  setTimeout(function(){ g.classList.add('stitched'); }, 260);
+
+  var h = document.createElementNS(NS,'svg');
+  h.setAttribute('viewBox','-84 -84 168 168');
+  h.setAttribute('class','suz');
+  h.style.width = '100%';
+  buildSuzani(h,'big');
+  $('#heroMark').appendChild(h);
+})();
+
+/* ═══════════════════════════════════════════════════════════
+   TIL — matnlar, xat, she'r
+   ═══════════════════════════════════════════════════════════ */
+
+var LANGS = ['uz','ru','en'];
+var lang = 'uz';
+var letterIO = null, poemIO = null;
+
+function buildLetter(t){
+  var box = $('#ltxt');
+  box.innerHTML = '';
+  if(letterIO) letterIO.disconnect();
+
+  t.letter.forEach(function(par){
+    var p = document.createElement('p');
+    p.className = 'ltp';
+    par.split(' ').forEach(function(word, wi){
+      var s = document.createElement('span');
+      s.className = 'w';
+      s.textContent = word;
+      /* kechikish paragraf ichida qayta boshlanadi — o'qish sur'ati tabiiy qoladi */
+      s.style.setProperty('--d', (wi*0.024).toFixed(3)+'s');
+      p.appendChild(s);
+      p.appendChild(document.createTextNode(' '));
+    });
+    box.appendChild(p);
+  });
+
+  if(reduce){ $$('.ltp', box).forEach(function(p){ p.classList.add('ink'); }); return; }
+
+  letterIO = new IntersectionObserver(function(en){
+    en.forEach(function(e){
+      if(!e.isIntersecting) return;
+      e.target.classList.add('ink');
+      letterIO.unobserve(e.target);
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -6% 0px'});
+  $$('.ltp', box).forEach(function(p){ letterIO.observe(p); });
+}
+
+function buildPoem(t){
+  var box = $('#poemLines'), tr = $('#poemTr');
+  var lines = t.poem || T.uz.poem;
+  box.innerHTML = '';
+  if(poemIO) poemIO.disconnect();
+
+  lines.forEach(function(line, i){
+    var row = document.createElement('div');
+    row.className = 'pl';
+    row.style.setProperty('--d', (i*0.11).toFixed(2)+'s');
+
+    var rail = document.createElement('i');
+    rail.className = 'rail';
+    rail.setAttribute('aria-hidden','true');
+    rail.textContent = line.charAt(0).toUpperCase();
+
+    var txt = document.createElement('p');
+    txt.className = 'txt';
+    var cap = document.createElement('span');
+    cap.className = 'cap';
+    cap.textContent = line.charAt(0);
+    txt.appendChild(cap);
+    txt.appendChild(document.createTextNode(line.slice(1)));
+
+    row.appendChild(rail);
+    row.appendChild(txt);
+    box.appendChild(row);
+  });
+
+  if(t.poemTr){ tr.textContent = t.poemTr; tr.hidden = false; }
+  else { tr.textContent = ''; tr.hidden = true; }
+
+  if(reduce){ $$('.pl', box).forEach(function(p){ p.classList.add('in'); }); return; }
+
+  poemIO = new IntersectionObserver(function(en){
+    en.forEach(function(e){
+      if(!e.isIntersecting) return;
+      e.target.classList.add('in');
+      poemIO.unobserve(e.target);
+    });
+  }, {threshold:.2, rootMargin:'0px 0px -6% 0px'});
+  $$('.pl', box).forEach(function(p){ poemIO.observe(p); });
+}
+
+function applyLang(code){
+  if(!T[code]) code = 'uz';
+  lang = code;
+  var t = T[code];
+
+  $$('[data-t]').forEach(function(el){
+    var k = el.getAttribute('data-t');
+    if(typeof t[k] === 'string') el.textContent = t[k];
+  });
+
+  $$('.cal-dow').forEach(function(el,i){ el.textContent = t.dows[i]; });
+
+  $$('.lang-btn').forEach(function(b){
+    var on = b.getAttribute('data-lang') === code;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-current', on ? 'true' : 'false');
+  });
+  $('#langThumb').style.setProperty('--i', LANGS.indexOf(code));
+  document.documentElement.setAttribute('lang', t.htmlLang);
+  $('#gate').setAttribute('aria-label', t.hint);
+
+  buildLetter(t);
+  buildPoem(t);
+  try{ localStorage.setItem('ro_lang', code); }catch(e){}
+}
+
+$('#langPill').addEventListener('click', function(e){
+  var b = e.target.closest('.lang-btn');
+  if(b) applyLang(b.getAttribute('data-lang'));
+});
+
+/* ═══════════════ KALENDAR ═══════════════ */
+(function(){
+  var g = $('#calGrid');
+  var frag = document.createDocumentFragment();
+  var i, el;
+
+  for(i=0;i<7;i++){ el=document.createElement('div'); el.className='cal-dow'; frag.appendChild(el); }
+
+  var first  = new Date(CONFIG.calYear, CONFIG.calMonth, 1);
+  var offset = (first.getDay() + 6) % 7;                       /* dushanbadan */
+  var total  = new Date(CONFIG.calYear, CONFIG.calMonth+1, 0).getDate();
+
+  for(i=0;i<offset;i++){ el=document.createElement('div'); el.className='cal-d empty'; frag.appendChild(el); }
+  for(i=1;i<=total;i++){
+    el=document.createElement('div');
+    el.className='cal-d' + (i===CONFIG.calHighlight ? ' hot' : '');
+    var sp = document.createElement('span'); sp.textContent = i;
+    el.appendChild(sp);
+    frag.appendChild(el);
+  }
+  g.appendChild(frag);
+})();
+
+/* ═══════════════ COUNTDOWN — raqamlar aylanib almashadi ═══════════════ */
+(function(){
+  var target = new Date(CONFIG.date).getTime();
+  var units = [
+    {el:$('#cdD'), v:null},
+    {el:$('#cdH'), v:null},
+    {el:$('#cdM'), v:null},
+    {el:$('#cdS'), v:null}
+  ];
+
+  function pad(n){ return n<10 ? '0'+n : ''+n; }
+
+  function setUnit(u, val){
+    if(u.v === val) return;
+    var first = (u.v === null);
+    u.v = val;
+
+    var span = document.createElement('span');
+    span.textContent = val;
+
+    if(first || reduce){
+      u.el.innerHTML = '';
+      u.el.appendChild(span);
+      return;
+    }
+
+    var old = u.el.firstElementChild;
+    span.classList.add('in');
+    u.el.appendChild(span);
+    if(old){
+      old.classList.remove('in');
+      old.classList.add('out');
+      setTimeout(function(){ if(old.parentNode) old.parentNode.removeChild(old); }, 460);
+    }
+  }
+
+  function tick(){
+    var diff = target - Date.now();
+    if(diff < 0) diff = 0;
+    var s = Math.floor(diff/1000);
+    setUnit(units[0], pad(Math.floor(s/86400)));
+    setUnit(units[1], pad(Math.floor(s/3600)%24));
+    setUnit(units[2], pad(Math.floor(s/60)%60));
+    setUnit(units[3], pad(s%60));
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+
+/* ═══════════════ xaritalar ═══════════════ */
+$('#mapG').href = CONFIG.mapGoogle;
+$('#mapY').href = 'https://yandex.com/maps/?text=' + encodeURIComponent(CONFIG.mapQuery);
+
+/* ═══════════════ SCROLL — ochilish va kashta tikilishi ═══════════════ */
+(function(){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting) return;
+      var el = en.target;
+      el.classList.add('in');
+      if(el.classList.contains('suz')) el.classList.add('stitched');
+      io.unobserve(el);
+    });
+  }, { threshold:0.16, rootMargin:'0px 0px -7% 0px' });
+
+  $$('.reveal, .suz').forEach(function(el){
+    if(el.closest('#gate')) return;
+    io.observe(el);
+  });
+})();
+
+/* ═══════════════ PARALLAKS + TIKUV CHIZIG'I ═══════════════ */
+(function(){
+  var ikat = $('#bgIkat'), fill = $('#progFill'), dot = $('#progDot');
+  var ticking = false;
+
+  function frame(){
+    ticking = false;
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    var p = Math.min(1, Math.max(0, y/max));
+
+    fill.style.setProperty('--p', p.toFixed(4));
+    dot.style.setProperty('--p', p.toFixed(4));
+    if(!reduce) ikat.style.transform = 'translate3d(0,' + (y*0.055).toFixed(1) + 'px,0)';
+  }
+
+  addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(frame);
+  }, {passive:true});
+  frame();
+})();
+
+/* ═══════════════ OLTIN CHANG — sahifa fonida ═══════════════ */
+(function(){
+  if(reduce) return;
+  var cv = $('#dust'), ctx = cv.getContext('2d');
+  var dpr = Math.min(window.devicePixelRatio||1, 2);
+  var motes = [], N = window.innerWidth < 620 ? 26 : 44;
+  var w = 0, h = 0, on = false;
+
+  function size(){
+    w = innerWidth; h = innerHeight;
+    cv.width = Math.floor(w*dpr); cv.height = Math.floor(h*dpr);
+    cv.style.width = w+'px'; cv.style.height = h+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+
+  function seed(){
+    motes = [];
+    for(var i=0;i<N;i++){
+      motes.push({
+        x: Math.random()*w,
+        y: Math.random()*h,
+        r: 0.5 + Math.random()*1.5,
+        s: 0.06 + Math.random()*0.24,
+        d: Math.random()*6.283,
+        a: 0.14 + Math.random()*0.42
+      });
+    }
+  }
+
+  function loop(){
+    if(!on) return;
+    ctx.clearRect(0,0,w,h);
+    for(var i=0;i<motes.length;i++){
+      var m = motes[i];
+      m.y -= m.s;
+      m.d += 0.006;
+      m.x += Math.sin(m.d)*0.22;
+      if(m.y < -6){ m.y = h+6; m.x = Math.random()*w; }
+
+      var tw = m.a * (0.62 + 0.38*Math.sin(m.d*1.7));
+      ctx.beginPath();
+      ctx.arc(m.x, m.y, m.r, 0, 6.283);
+      ctx.fillStyle = 'rgba(231,206,140,' + tw.toFixed(3) + ')';
+      ctx.fill();
+    }
+    requestAnimationFrame(loop);
+  }
+
+  size(); seed();
+  addEventListener('resize', function(){ size(); seed(); });
+  document.addEventListener('visibilitychange', function(){
+    if(document.hidden){ on = false; }
+    else if(document.body.classList.contains('entered')){ on = true; requestAnimationFrame(loop); }
+  });
+
+  window.__dustStart = function(){ if(!on){ on = true; requestAnimationFrame(loop); } };
+})();
+
+/* ═══════════════ DARVOZA YULDUZLARI ═══════════════ */
+(function(){
+  var cv = $('#gstars'), ctx = cv.getContext('2d');
+  var dpr = Math.min(window.devicePixelRatio||1, 2);
+  var stars = [], w = 0, h = 0, on = true, dead = false, t = 0;
+
+  function size(){
+    w = cv.clientWidth || innerWidth; h = cv.clientHeight || innerHeight;
+    cv.width = Math.floor(w*dpr); cv.height = Math.floor(h*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  function seed(){
+    stars = [];
+    var N = w < 620 ? 60 : 110;
+    for(var i=0;i<N;i++){
+      stars.push({
+        x: Math.random()*w,
+        y: Math.random()*h,
+        r: 0.4 + Math.random()*1.3,
+        p: Math.random()*6.283,
+        s: 0.4 + Math.random()*1.4,
+        a: 0.16 + Math.random()*0.5
+      });
+    }
+  }
+  function paint(){
+    ctx.clearRect(0,0,w,h);
+    for(var i=0;i<stars.length;i++){
+      var s = stars[i];
+      var tw = s.a * (0.45 + 0.55*Math.sin(t*s.s + s.p));
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, 6.283);
+      ctx.fillStyle = 'rgba(247,232,199,' + Math.max(0,tw).toFixed(3) + ')';
+      ctx.fill();
+    }
+  }
+
+  function loop(){
+    if(!on) return;
+    t += 0.016;
+    paint();
+    requestAnimationFrame(loop);
+  }
+
+  size(); seed();
+  if(reduce){ on = false; paint(); }        /* harakatsiz — bir marta chiziladi */
+  else requestAnimationFrame(loop);
+
+  addEventListener('resize', function(){
+    if(dead) return;
+    size(); seed();
+    if(!on) paint();
+  });
+  window.__starsStop = function(){ on = false; dead = true; };
+})();
+
+/* ═══════════════ IPAK IP — kursor ortidan tikilib boradi ═══════════════ */
+(function(){
+  if(reduce) return;
+  var cv = $('#thread'), ctx = cv.getContext('2d');
+  var pts = [], MAX = 26, dpr = Math.min(window.devicePixelRatio||1, 2);
+  var running = false, idle = 0;
+
+  function size(){
+    cv.width  = Math.floor(innerWidth  * dpr);
+    cv.height = Math.floor(innerHeight * dpr);
+    cv.style.width  = innerWidth+'px';
+    cv.style.height = innerHeight+'px';
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+  size();
+  addEventListener('resize', size);
+
+  function push(x,y){
+    var last = pts[pts.length-1];
+    if(last && Math.abs(last.x-x) < 3 && Math.abs(last.y-y) < 3) return;
+    pts.push({x:x, y:y, a:1});
+    if(pts.length > MAX) pts.shift();
+    idle = 0;
+    if(!running){ running = true; requestAnimationFrame(loop); }
+  }
+
+  addEventListener('pointermove', function(e){
+    if(e.pointerType === 'touch') return;
+    push(e.clientX, e.clientY);
+  }, {passive:true});
+
+  function loop(){
+    ctx.clearRect(0,0,innerWidth,innerHeight);
+    var i, p, q;
+
+    for(i=1;i<pts.length;i++){
+      p = pts[i-1]; q = pts[i];
+      var t = i/pts.length;
+      ctx.beginPath();
+      ctx.moveTo(p.x,p.y); ctx.lineTo(q.x,q.y);
+      ctx.strokeStyle = 'rgba(231,206,140,' + (t*t*0.5*p.a).toFixed(3) + ')';
+      ctx.lineWidth = 0.7 + t*1.5;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+    }
+
+    /* har uchinchi nuqtada — kashta chok belgisi */
+    for(i=0;i<pts.length;i+=3){
+      p = pts[i];
+      var tt = i/pts.length;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, 1.1 + tt*0.9, 0, 6.284);
+      ctx.fillStyle = 'rgba(201,162,39,' + (tt*0.34*p.a).toFixed(3) + ')';
+      ctx.fill();
+    }
+
+    for(i=0;i<pts.length;i++) pts[i].a *= 0.955;
+    while(pts.length && pts[0].a < 0.05) pts.shift();
+
+    idle++;
+    if(pts.length === 0 && idle > 40){ running = false; ctx.clearRect(0,0,innerWidth,innerHeight); return; }
+    requestAnimationFrame(loop);
+  }
+})();
+
+/* ═══════════════ MUSIQA ═══════════════ */
+var Music = (function(){
+  var au = $('#au'), btn = $('#musicBtn'), loaded = false, raf = 0;
+  au.volume = 0;
+
+  function fade(to, done){
+    cancelAnimationFrame(raf);
+    var from = au.volume, t0 = Date.now(), D = 1400;
+    (function step(){
+      var k = Math.min(1, (Date.now()-t0)/D);
+      au.volume = Math.max(0, Math.min(1, from + (to-from)*k));
+      if(k < 1) raf = requestAnimationFrame(step); else if(done) done();
+    })();
+  }
+
+  function mark(on){
+    btn.classList.toggle('playing', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+
+  function play(){
+    if(!loaded){ au.src = CONFIG.music; au.load(); loaded = true; }
+    var pr = au.play();
+    if(pr && pr.then) return pr.then(function(){ mark(true); fade(0.5); });
+    mark(true); fade(0.5);
+    return null;
+  }
+
+  function stop(){
+    fade(0, function(){ au.pause(); });
+    mark(false);
+  }
+
+  btn.addEventListener('click', function(){
+    if(au.paused) { var p = play(); if(p && p.catch) p.catch(function(){ mark(false); }); }
+    else stop();
+  });
+
+  return { play:play, stop:stop };
+})();
+
+/* ═══════════════ DARVOZANI OCHISH ═══════════════ */
+(function(){
+  var gate = $('#gate'), done = false;
+
+  function open(){
+    if(done) return;
+    done = true;
+
+    gate.classList.add('open');
+    document.body.classList.remove('locked');
+    document.body.classList.add('entered');
+
+    if(window.__dustStart) window.__dustStart();
+
+    if(CONFIG.autoplay){
+      var p = Music.play();
+      if(p && p.catch) p.catch(function(){});   /* brauzer ruxsat bermasa — tugmada qoladi */
+    }
+
+    setTimeout(function(){ gate.classList.add('gone'); }, 1050);
+    setTimeout(function(){
+      gate.style.display = 'none';
+      if(window.__starsStop) window.__starsStop();
+    }, 2000);
+  }
+
+  gate.addEventListener('click', open);
+  gate.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); }
+  });
+})();
+
+/* ═══════════════ ishga tushirish ═══════════════ */
+var saved = 'uz';
+try{ saved = localStorage.getItem('ro_lang') || 'uz'; }catch(e){}
+applyLang(saved);
+
+})();
+</script>
+
+</body>
+</html>
